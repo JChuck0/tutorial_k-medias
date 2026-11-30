@@ -1,0 +1,5 @@
+,Árbol,Random Forest
+Accuracy test,0.9947,0.9952
+F1 macro test,0.9925,0.9927
+Errores en test (de 4128),22,20
+Hojas (reglas) totales,117,47847

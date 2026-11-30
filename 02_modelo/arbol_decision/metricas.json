@@ -1,0 +1,23 @@
+{
+  "modelo": "Árbol de decisión",
+  "mejores_parametros": {
+    "max_depth": 12,
+    "min_samples_leaf": 1
+  },
+  "profundidad": 12,
+  "hojas": 117,
+  "acc_train": 1.0,
+  "acc_test": 0.9947,
+  "f1_macro_test": 0.9925,
+  "importancia_variables": {
+    "Latitude": 0.3283,
+    "Longitude": 0.1472,
+    "MedInc": 0.5244
+  },
+  "arbol_sin_limites": {
+    "profundidad": 12,
+    "hojas": 117,
+    "acc_train": 1.0,
+    "acc_test": 0.9947
+  }
+}
