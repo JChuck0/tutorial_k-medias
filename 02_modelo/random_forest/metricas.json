@@ -1,0 +1,19 @@
+{
+  "modelo": "Random Forest",
+  "mejores_parametros": {
+    "max_depth": null,
+    "max_features": "sqrt",
+    "n_estimators": 200
+  },
+  "f1_macro_cv": 0.9933,
+  "acc_train": 1.0,
+  "acc_test": 0.9952,
+  "f1_macro_test": 0.9927,
+  "importancia_variables": {
+    "Latitude": 0.2777,
+    "Longitude": 0.2698,
+    "MedInc": 0.4525
+  },
+  "hojas_totales": 47847,
+  "seg_prediccion_test": 0.048
+}
